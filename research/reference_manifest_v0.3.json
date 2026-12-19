@@ -1,0 +1,101 @@
+{
+  "designs": [
+    {
+      "key": "zve_default",
+      "repo": "ArcaneLantern/zve10ii-open-gate-test",
+      "revision": "5f9688170ec1ae5cfc412c5983e50143de686806",
+      "path": "windows/tools/modding/designs/ogsq_zve10m2_v1.json",
+      "git_blob_sha1": "28b98571e0370edab1a69fef4ad7fbee2e52d830",
+      "design": "ogsq_zve10m2_v1"
+    },
+    {
+      "key": "a6700_default",
+      "repo": "ArcaneLantern/a6700-open-gate-test",
+      "revision": "8ba91001ef3a333b0f13de5e3f4e716e48251ee1",
+      "path": "windows/tools/modding/designs/ogsq32_a6700_v1.json",
+      "git_blob_sha1": "e6867eba01c17c4b9dd197e69c260b1ac3bc1492",
+      "design": "ogsq32_a6700_v1"
+    },
+    {
+      "key": "a6700_native",
+      "repo": "ArcaneLantern/a6700-open-gate-test",
+      "revision": "8ba91001ef3a333b0f13de5e3f4e716e48251ee1",
+      "path": "contrib/real57-og57n32/og57n32_a6700_v2.json",
+      "git_blob_sha1": "de68b9aca43a789e46d5e9033a1a19fd8fedb655",
+      "design": "og57n32_a6700_v2"
+    },
+    {
+      "key": "fx30_native",
+      "repo": "ArcaneLantern/fx30-open-gate-test",
+      "revision": "661849e78bba7a947743e43e021578def5ed5e92",
+      "path": "windows/tools/modding/designs/og57n_fx30_v1.json",
+      "git_blob_sha1": "7c203b675fac48758bbdc9da64bd0a6c0960ccc6",
+      "design": "og57n_fx30_v1"
+    }
+  ],
+  "source_modules": [
+    {
+      "key": "a1m2/build_fhnative.py",
+      "repo": "ArcaneLantern/a1ii-open-gate-test",
+      "revision": "a74c4e9c02ecbd1accab09d954503aa16327e7a7",
+      "path": "windows/tools/modding/a1m2/build_fhnative.py",
+      "git_blob_sha1": "14fb9067b743e36d68dcfcaf6718b1f4dfea7e71"
+    },
+    {
+      "key": "a1m2/build_fhstage.py",
+      "repo": "ArcaneLantern/a1ii-open-gate-test",
+      "revision": "a74c4e9c02ecbd1accab09d954503aa16327e7a7",
+      "path": "windows/tools/modding/a1m2/build_fhstage.py",
+      "git_blob_sha1": "74ed3a180255b345e2726345debf6b5c0edcbb48"
+    },
+    {
+      "key": "a1m2/lint_split_record.py",
+      "repo": "ArcaneLantern/a1ii-open-gate-test",
+      "revision": "a74c4e9c02ecbd1accab09d954503aa16327e7a7",
+      "path": "windows/tools/modding/a1m2/lint_split_record.py",
+      "git_blob_sha1": "a3bb0a4b42ca2c8a1ec247678a828fae28c78145"
+    },
+    {
+      "key": "a7r5/build_fhnative.py",
+      "repo": "ArcaneLantern/a7rv-open-gate-test",
+      "revision": "a14c222b356cc7771a254005e9411479a65db75b",
+      "path": "windows/tools/modding/a7r5/build_fhnative.py",
+      "git_blob_sha1": "c29715142146e0f0ca16bb7afd04b986e74f03a3"
+    },
+    {
+      "key": "a7r5/build_fhstage.py",
+      "repo": "ArcaneLantern/a7rv-open-gate-test",
+      "revision": "a14c222b356cc7771a254005e9411479a65db75b",
+      "path": "windows/tools/modding/a7r5/build_fhstage.py",
+      "git_blob_sha1": "9af32c1cdaad1c1330da5236f6f9b92bb7aa9648"
+    },
+    {
+      "key": "a7r5/lint_split_record.py",
+      "repo": "ArcaneLantern/a7rv-open-gate-test",
+      "revision": "a14c222b356cc7771a254005e9411479a65db75b",
+      "path": "windows/tools/modding/a7r5/lint_split_record.py",
+      "git_blob_sha1": "d55e249aa74aa5a2b59d31810bf159716ddbc0a4"
+    },
+    {
+      "key": "a9m3/build_fhnative.py",
+      "repo": "ArcaneLantern/a9iii-open-gate-test",
+      "revision": "28f0a105ee282f1ae1954e0ab0c469f440072ba2",
+      "path": "windows/tools/modding/a9m3/build_fhnative.py",
+      "git_blob_sha1": "b1db76975401508a340ce727a2b7ebe1d87bb1dc"
+    },
+    {
+      "key": "a9m3/build_fhstage.py",
+      "repo": "ArcaneLantern/a9iii-open-gate-test",
+      "revision": "28f0a105ee282f1ae1954e0ab0c469f440072ba2",
+      "path": "windows/tools/modding/a9m3/build_fhstage.py",
+      "git_blob_sha1": "ab67472f729eb6e7e43086f936d09ab9697fb619"
+    },
+    {
+      "key": "a9m3/lint_split_record.py",
+      "repo": "ArcaneLantern/a9iii-open-gate-test",
+      "revision": "28f0a105ee282f1ae1954e0ab0c469f440072ba2",
+      "path": "windows/tools/modding/a9m3/lint_split_record.py",
+      "git_blob_sha1": "6ceaf1959a8cb4a8896f8d59ef8f46445c4b5acc"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "scope": "Static aggregate comparison of published artifacts, not a firmware port or proof of hardware operation.",
+  "record_comparison": {
+    "L": {
+      "words_per_record": 1500,
+      "zve_vs_a6700_stock_differing_words": 6,
+      "zve_vs_a6700_default_differing_words": 6,
+      "cross_body_difference_positions_unchanged": true,
+      "a6700_default_vs_native_differing_words": 120,
+      "native_delta_overlap_with_zve_stock_differences": 0,
+      "a6700_native_stock_matches_a6700_default_stock": true,
+      "a6700_vs_fx30_native_differing_words": 6,
+      "a6700_vs_fx30_stock_differing_words": 6,
+      "a6700_native_changed_words_from_stock": 284,
+      "fx30_native_changed_words_from_stock": 284,
+      "native_change_masks_equal": true,
+      "native_same_change_values_count": 284
+    },
+    "R": {
+      "words_per_record": 1500,
+      "zve_vs_a6700_stock_differing_words": 6,
+      "zve_vs_a6700_default_differing_words": 6,
+      "cross_body_difference_positions_unchanged": true,
+      "a6700_default_vs_native_differing_words": 140,
+      "native_delta_overlap_with_zve_stock_differences": 0,
+      "a6700_native_stock_matches_a6700_default_stock": true,
+      "a6700_vs_fx30_native_differing_words": 6,
+      "a6700_vs_fx30_stock_differing_words": 6,
+      "a6700_native_changed_words_from_stock": 304,
+      "fx30_native_changed_words_from_stock": 304,
+      "native_change_masks_equal": true,
+      "native_same_change_values_count": 304
+    }
+  },
+  "module_ast_comparison": {
+    "build_fhnative.py": {
+      "variant_count": 3,
+      "structural_ast_equal": true
+    },
+    "build_fhstage.py": {
+      "variant_count": 3,
+      "structural_ast_equal": true
+    },
+    "lint_split_record.py": {
+      "variant_count": 3,
+      "structural_ast_equal": true
+    }
+  }
+}
