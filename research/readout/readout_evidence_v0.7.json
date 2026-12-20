@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-20",
+  "scope": "Read-only source/package inspection; no camera or firmware execution.",
+  "upstream_heads": [
+    {
+      "repo": "ArcaneLantern/zve10ii-open-gate-test",
+      "head": "5f9688170ec1ae5cfc412c5983e50143de686806"
+    },
+    {
+      "repo": "ArcaneLantern/a6700-open-gate-test",
+      "head": "8ba91001ef3a333b0f13de5e3f4e716e48251ee1"
+    },
+    {
+      "repo": "ArcaneLantern/fx30-open-gate-test",
+      "head": "661849e78bba7a947743e43e021578def5ed5e92"
+    },
+    {
+      "repo": "ArcaneLantern/arcane-lantern-patch-kit",
+      "head": "2eb127b997c21852246d8d99a1b9067efd8397fa"
+    }
+  ],
+  "fork": {
+    "repo": "Maximapple/zve10ii-open-gate-test",
+    "snapshot": "acb7b90bcfdd645b74713caa0b27da8d09ae5321",
+    "sensor_fix_commit": "34bf4fd37a05283dbc06d0b7836e940abd7a4ff5",
+    "source_files": [
+      {
+        "path": "tests/test_opengate_zpd_fix_zve10m2.py",
+        "git_blob": "d2990a64d22dff10b6317f0272d6e83c0289ff0a"
+      },
+      {
+        "path": "tests/test_wave21e_zve10m2.py",
+        "git_blob": "a60e394f5c9ae1650231d25e0e789bb3a54d7a33"
+      },
+      {
+        "path": "tests/test_volatile_hstype_zve10m2.py",
+        "git_blob": "220a9dc0debe1c1a4a02ccbb8f0ba0277f6cde7a"
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/zve10m2_apply.py",
+        "git_blob": "06cfb6e933749e774287f48b86b06cd4357a2300"
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/zve10m2_run.py",
+        "git_blob": "eb9c7fc4413f20a6d68844afec584bdd831138a9"
+      },
+      {
+        "path": "windows/tools/modding/designs/opengate_zpd_fix_zve10m2_v1.json",
+        "git_blob": "60ec881b9d1d859fc661bd7b9b0c4c171b4cb423"
+      },
+      {
+        "path": "windows/tools/modding/designs/oversampled_1080p60_zve10m2_v1.json",
+        "git_blob": "af158bb00f083038f320ef0cf5412bbb136d5afd"
+      },
+      {
+        "path": "contrib/zve10m2_volatile_og57cp/og57cp_volatile_zve10m2_v1.json",
+        "git_blob": "78429022a23226e8153e06a8e0af4abd3a07bb1a"
+      },
+      {
+        "path": "contrib/zve10m2_volatile_og57cp/volatile_hstype_zve10m2_102.json",
+        "git_blob": "e888bb101c32bf6704a6bf04e002afce2cbfd011"
+      }
+    ],
+    "package_pins": [
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_vol_hstype_apply.so",
+        "git_blob": "26d87dd2062d25cf7783fdbaec2e64d553ad2fd3",
+        "pinned_sha256": "1a4bb2c5fe6e4c7ec968a0cd35efecbedb08f1e508eeb336b95efde682790503",
+        "observed_sha256": "1a4bb2c5fe6e4c7ec968a0cd35efecbedb08f1e508eeb336b95efde682790503",
+        "size": 8664,
+        "hash_matches": true,
+        "elf_aarch64": true
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_vol_hstype_putback.so",
+        "git_blob": "e64684f31c33d08abe605037baa19f0a5be22cc7",
+        "pinned_sha256": "0e9e271191b3ca7a40e6ebbb858c398b4c59cc679825f0b544f7185adcdcc43b",
+        "observed_sha256": "0e9e271191b3ca7a40e6ebbb858c398b4c59cc679825f0b544f7185adcdcc43b",
+        "size": 8696,
+        "hash_matches": true,
+        "elf_aarch64": true
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_og57cp_vol_apply.so",
+        "git_blob": "73e5cec6412eac7624db24abfc0fa916c16cd70f",
+        "pinned_sha256": "2d407549e40e83758b2055231fab36e670bdbd434783c832ca2762c39655a8fa",
+        "observed_sha256": "2d407549e40e83758b2055231fab36e670bdbd434783c832ca2762c39655a8fa",
+        "size": 10984,
+        "hash_matches": true,
+        "elf_aarch64": true
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_og57cp_vol_putback.so",
+        "git_blob": "8bb6f49475320a7282315ea6b4748935438ad59d",
+        "pinned_sha256": "8a7f3e83f142fe22119890ef9c26aa410e120bcb9411d7bd8b395e76d5ae541d",
+        "observed_sha256": "8a7f3e83f142fe22119890ef9c26aa410e120bcb9411d7bd8b395e76d5ae541d",
+        "size": 11016,
+        "hash_matches": true,
+        "elf_aarch64": true
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_zpd_apply.so",
+        "git_blob": "219f683c4b496b6f165a323e20602bc914f3a42d",
+        "pinned_sha256": "a3bb1939906109dfcb296fc8d7130adcbcac5af88111a1f90a2559f9e591e405",
+        "observed_sha256": "a3bb1939906109dfcb296fc8d7130adcbcac5af88111a1f90a2559f9e591e405",
+        "size": 16592,
+        "hash_matches": true,
+        "elf_aarch64": true
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_zpd_putback.so",
+        "git_blob": "b6a671052ef37850df562d0336162e77b3668069",
+        "pinned_sha256": "6b384a54ca7099a98b9dbee382f192fb1590fa9f196f43b7dda4ab5000399622",
+        "observed_sha256": "6b384a54ca7099a98b9dbee382f192fb1590fa9f196f43b7dda4ab5000399622",
+        "size": 16608,
+        "hash_matches": true,
+        "elf_aarch64": true
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_hd1080_apply.so",
+        "git_blob": "3c85dba437b31cd7e242ca87a053aea893d9cc05",
+        "pinned_sha256": "99a8538ea21bf8b01ff40c64242c49f8a241338b017958f8f9a286dbde528204",
+        "observed_sha256": "99a8538ea21bf8b01ff40c64242c49f8a241338b017958f8f9a286dbde528204",
+        "size": 11704,
+        "hash_matches": true,
+        "elf_aarch64": true
+      },
+      {
+        "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_hd1080_putback.so",
+        "git_blob": "847ab615f2b522ac25e4b8bb5fe5a819990f169c",
+        "pinned_sha256": "a1c491750b174eeb9379ac4bc20f829374c54c0774e79f8fbf497ed4b17b8a1e",
+        "observed_sha256": "a1c491750b174eeb9379ac4bc20f829374c54c0774e79f8fbf497ed4b17b8a1e",
+        "size": 12088,
+        "hash_matches": true,
+        "elf_aarch64": true
+      }
+    ],
+    "design_checks": {
+      "zpdSiteCount": 7,
+      "vol57Count": 8,
+      "volHstypeCount": 4,
+      "zpdOverlapVol57": 0,
+      "zpdOverlapVolHstype": 0,
+      "sameClaimedArtifact": true,
+      "vol57DeclaredPersistentWrites": false,
+      "volHstypeDeclaredPersistentWrites": false,
+      "allLengthsIntegral": true,
+      "artifactClaim": "99a1d5ac2f1c873cb560cdb8983c9f001fcdf3efbc1f0b68a323fbfb86f7331c",
+      "sitesConsistentLengths": true
+    },
+    "declared_default_4k_includes_volatile_mode_and_sensor_row_fix": true,
+    "declared_default_4k_putback_includes_both_inverse_components": true,
+    "declared_volatile_57k_default_has_sensor_row_fix": false,
+    "legacy_persistent_mode_still_exposed": true,
+    "diagnostic_fault_bypass_still_exposed": true,
+    "full_firmware_emulation_reproduced": false,
+    "physical_test_run": false
+  },
+  "external_reference_files": [
+    {
+      "repo": "Himpq/FireHydrant",
+      "ref": "87395fa1a379d7f10b805247e97a67c66a6082ac",
+      "path": "opengate_glitch/README.md",
+      "git_blob": "8c04f72191dc98b22957b3432e66bbaf5615fe19"
+    },
+    {
+      "repo": "Himpq/Pilot",
+      "ref": "844f9a75e26014443f18901b27e2ad9bd9cde00b",
+      "path": "modules/video_modes/README.md",
+      "git_blob": "c2dca635c5fddf9c644c2249dab0f8e209ad2641"
+    },
+    {
+      "repo": "Himpq/Pilot",
+      "ref": "844f9a75e26014443f18901b27e2ad9bd9cde00b",
+      "path": "modules/video_modes/al6k_tables.h",
+      "git_blob": "0e3a9266c94e165af48757c4f5dc613cc24ccde5"
+    },
+    {
+      "repo": "Himpq/Pilot",
+      "ref": "844f9a75e26014443f18901b27e2ad9bd9cde00b",
+      "path": "modules/video_modes/pilot_video_modes.c",
+      "git_blob": "87215c59b729a966e20ed22ec79456301971867d"
+    },
+    {
+      "repo": "Himpq/Pilot",
+      "ref": "844f9a75e26014443f18901b27e2ad9bd9cde00b",
+      "path": "modules/video_modes/2K_OPENGATE_CONTAINER.md",
+      "git_blob": "d6f56260977096791aa593cd7feb28019f8e14fb"
+    },
+    {
+      "repo": "Himpq/Pilot",
+      "ref": "844f9a75e26014443f18901b27e2ad9bd9cde00b",
+      "path": "modules/6k/README.md",
+      "git_blob": "0c2d5df3b5a7b993d7b0c1694e73e58f31e3aaf2"
+    }
+  ],
+  "dependency_search": {
+    "seven_helpers": [
+      "locate_file.py",
+      "gen_block_words.py",
+      "build_fhpost.py",
+      "build_og4k_data.py",
+      "og57_axis_geometry.py",
+      "emu_packer_fit.py",
+      "emu_vcd_chmem.py"
+    ],
+    "scope": [
+      {
+        "repo": "Maximapple/zve10ii-open-gate-test",
+        "recursive_tree_entries": 425
+      },
+      {
+        "repo": "Himpq/Pilot",
+        "recursive_tree_entries": 617
+      },
+      {
+        "repo": "Himpq/FireHydrant",
+        "recursive_tree_entries": 70
+      }
+    ],
+    "found": [],
+    "pilot_generated_table_generator_found": false
+  },
+  "comments_checked": [
+    {
+      "repo": "ArcaneLantern/zve10ii-open-gate-test",
+      "issue": 6,
+      "url": "https://github.com/ArcaneLantern/zve10ii-open-gate-test/issues/6#issuecomment-7887434147",
+      "created": "2026-12-20T13:20:00Z",
+      "author": "Maximapple"
+    },
+    {
+      "repo": "ArcaneLantern/zve10ii-open-gate-test",
+      "issue": 9,
+      "url": "https://github.com/ArcaneLantern/zve10ii-open-gate-test/issues/9#issuecomment-7886791962",
+      "created": "2026-12-20T12:35:23Z",
+      "author": "Maximapple"
+    },
+    {
+      "repo": "ArcaneLantern/zve10ii-open-gate-test",
+      "issue": 3,
+      "url": "https://github.com/ArcaneLantern/zve10ii-open-gate-test/issues/3#issuecomment-7886791792",
+      "created": "2026-12-20T12:35:22Z",
+      "author": "Maximapple"
+    },
+    {
+      "repo": "ArcaneLantern/zve10ii-open-gate-test",
+      "issue": 10,
+      "url": "https://github.com/ArcaneLantern/zve10ii-open-gate-test/issues/10#issuecomment-7887218741",
+      "created": "2026-12-20T13:05:22Z",
+      "author": "Maximapple"
+    },
+    {
+      "repo": "ArcaneLantern/zve10ii-open-gate-test",
+      "issue": 11,
+      "url": "https://github.com/ArcaneLantern/zve10ii-open-gate-test/issues/11#issuecomment-7887218937",
+      "created": "2026-12-20T13:05:23Z",
+      "author": "Maximapple"
+    },
+    {
+      "repo": "ArcaneLantern/a6700-open-gate-test",
+      "issue": 24,
+      "url": "https://github.com/ArcaneLantern/a6700-open-gate-test/issues/24#issuecomment-7887434809",
+      "created": "2026-12-20T13:20:02Z",
+      "author": "Maximapple"
+    },
+    {
+      "repo": "ArcaneLantern/fx30-open-gate-test",
+      "issue": 10,
+      "url": "https://github.com/ArcaneLantern/fx30-open-gate-test/issues/10#issuecomment-7887433769",
+      "created": "2026-12-20T13:19:58Z",
+      "author": "Maximapple"
+    },
+    {
+      "repo": "ArcaneLantern/fx30-open-gate-test",
+      "issue": 18,
+      "url": "https://github.com/ArcaneLantern/fx30-open-gate-test/issues/18#issuecomment-7887433454",
+      "created": "2026-12-20T13:19:57Z",
+      "author": "Maximapple"
+    }
+  ],
+  "dependency_issue_comment": "https://github.com/ArcaneLantern/zve10ii-open-gate-test/issues/16#issuecomment-7881807869"
+}
