@@ -1,0 +1,12 @@
+{
+  "domain": "DWG_LINEAR",
+  "source": "ZVE10II",
+  "reference": "S1H",
+  "neutralized_export": false,
+  "illumination_id": "",
+  "sony_input_transform": "",
+  "reference_input_transform": "",
+  "resolve_export_settings": "",
+  "capture_log": "",
+  "physical_patch_source": ""
+}
