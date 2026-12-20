@@ -1,0 +1,147 @@
+{
+  "ref": "55698ac9f6c2edd77f41b8202410d1504b9afb0e",
+  "design_checks": {
+    "nrvoff": {
+      "site_count": 1,
+      "guard_count": 2,
+      "all_sites_4byte_aligned": true,
+      "all_text_bounded": true,
+      "no_guard_site_overlap": true,
+      "distinct_sites": true,
+      "artifact_sha256": "99a1d5ac2f1c873cb560cdb8983c9f001fcdf3efbc1f0b68a323fbfb86f7331c"
+    },
+    "nrsoff": {
+      "site_count": 1,
+      "guard_count": 2,
+      "all_sites_4byte_aligned": true,
+      "all_text_bounded": true,
+      "no_guard_site_overlap": true,
+      "distinct_sites": true,
+      "artifact_sha256": "99a1d5ac2f1c873cb560cdb8983c9f001fcdf3efbc1f0b68a323fbfb86f7331c"
+    },
+    "lim28off": {
+      "site_count": 1,
+      "guard_count": 2,
+      "all_sites_4byte_aligned": true,
+      "all_text_bounded": true,
+      "no_guard_site_overlap": true,
+      "distinct_sites": true,
+      "artifact_sha256": "99a1d5ac2f1c873cb560cdb8983c9f001fcdf3efbc1f0b68a323fbfb86f7331c"
+    },
+    "nrslim28off": {
+      "site_count": 2,
+      "guard_count": 4,
+      "all_sites_4byte_aligned": true,
+      "all_text_bounded": true,
+      "no_guard_site_overlap": true,
+      "distinct_sites": true,
+      "artifact_sha256": "99a1d5ac2f1c873cb560cdb8983c9f001fcdf3efbc1f0b68a323fbfb86f7331c"
+    }
+  },
+  "combined_sites_match_union": true,
+  "combined_guards_match_union": true,
+  "temporal_site_disjoint_from_others": true,
+  "binary_checks": [
+    {
+      "key": "V16",
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_V16.so",
+      "blob_sha": "a79e80e9d52d9511dca809fc5ced5c17cab470ba",
+      "sha256": "33d49264857a5e59bcb203cbedee60526b45ccc0c0181ebe73668de8bf6663b9",
+      "size": 16240,
+      "match": true
+    },
+    {
+      "key": "V17",
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_V17.so",
+      "blob_sha": "d966ddd03bd43a4568ca7e24bfa55f0d6fe8af7e",
+      "sha256": "40f4c237c20fef17e343ecf3eecff4aaf1dbcfc0e545581e07108739503c91d7",
+      "size": 16240,
+      "match": true
+    },
+    {
+      "key": "Y16",
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_Y16.so",
+      "blob_sha": "76af4c091a26a6968348e3c5d293e571074aecb7",
+      "sha256": "983664c3ea1f43f45ceb30e8796325a8cc1bf6acd7aaf528bbb41190b45215a3",
+      "size": 16240,
+      "match": true
+    },
+    {
+      "key": "Y17",
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_Y17.so",
+      "blob_sha": "8bc71c3364204edde54f5eb4099f1b42315ecf4e",
+      "sha256": "7b5ecc532443f6219671438a4d71058fcb86a8d6709bfb9698a7dcef23eac3ac",
+      "size": 16240,
+      "match": true
+    },
+    {
+      "key": "H16",
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_H16.so",
+      "blob_sha": "57a43c0ee9cf749f66bfbb3b8ef5e6835035e3b7",
+      "sha256": "8b86f8f73a9d90fd0d47daabeb5f8c8ef6908ac18eca8965026845ebcd045901",
+      "size": 16240,
+      "match": true
+    },
+    {
+      "key": "H17",
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_H17.so",
+      "blob_sha": "5b1b8260638e6368455fe2551d401d247055b378",
+      "sha256": "771e2fe9b62129491c9b73edbb07e0528e979ef86f10c20e88a53f9e3082c58d",
+      "size": 16240,
+      "match": true
+    },
+    {
+      "key": "Z16",
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_Z16.so",
+      "blob_sha": "0bc409dfe5d9d7497df8bd7d9d0aa600525a1343",
+      "sha256": "3a50481a884a5c834acf8ba8cb40eb45c2ffc5e44d27dde939be683353788fe4",
+      "size": 16608,
+      "match": true
+    },
+    {
+      "key": "Z17",
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/libJit_zve10m2_Z17.so",
+      "blob_sha": "0675cae58042271dc57fdcf39ca6649fa47fa7cd",
+      "sha256": "f2cf0f3cc1ec7ffea7259981bf2587693eb2569e8e4b01e5258053e43ec13274",
+      "size": 16608,
+      "match": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "tests/test_nroff_zve10ii.py",
+      "git_blob_sha1": "3fc5cf19e51aa9725b9d36b59860c8ef4d9a96df"
+    },
+    {
+      "path": "windows/tools/modding/zve10m2/build_nroff_zve10m2.py",
+      "git_blob_sha1": "4a8db26bdee11e22395c3f22d602d5cb00c3d9eb"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/zve10m2_apply.py",
+      "git_blob_sha1": "02f56c09e5b2c4d53376ce5f11ae966f3573b1d6"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/zve10m2_run.py",
+      "git_blob_sha1": "77e3e00d6d8e51bd80b9126e2cba0c856ac4b73f"
+    },
+    {
+      "path": "windows/tools/modding/designs/nrvoff_zve10m2_v1.json",
+      "git_blob_sha1": "d941f5b97444fe47cea1e75c727aa67511882911"
+    },
+    {
+      "path": "windows/tools/modding/designs/nrsoff_zve10m2_v1.json",
+      "git_blob_sha1": "7c6c92cebe395c40c98beabc17674380b8dc488f"
+    },
+    {
+      "path": "windows/tools/modding/designs/lim28off_zve10m2_v1.json",
+      "git_blob_sha1": "3d19d9cc99b86482624a94e256efc49c4412d77d"
+    },
+    {
+      "path": "windows/tools/modding/designs/nrslim28off_zve10m2_v1.json",
+      "git_blob_sha1": "ee23c84c67ff5403613da81da03c2a5851ff1f76"
+    }
+  ],
+  "repository": "Maximapple/zve10ii-open-gate-test",
+  "pr": "https://github.com/ArcaneLantern/zve10ii-open-gate-test/pull/13",
+  "scope": "Static data and package consistency only; no upstream executables or firmware were run."
+}
