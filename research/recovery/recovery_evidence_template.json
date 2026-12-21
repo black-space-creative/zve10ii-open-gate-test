@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "artifact_id": "",
+    "body_id": "",
+    "configuration_id": "",
+    "firmware_id": "",
+    "observation_id": ""
+  },
+  "post": {
+    "artifact_id": "",
+    "body_id": "",
+    "configuration_id": "",
+    "firmware_id": "",
+    "observation_id": ""
+  },
+  "upstream_ready": null,
+  "checks": {
+    "complete_error_free_observation": "unknown",
+    "seven_identity_records_verified": "unknown",
+    "all_76_legacy_records_accounted_for": "unknown",
+    "runtime_dependent_records_reviewed_in_matching_context": "unknown",
+    "encoder_spans_match_baseline": "unknown",
+    "persistent_state_matches_baseline": "unknown",
+    "service_cleanup_independently_confirmed": "unknown",
+    "stock_controls_and_restart_behavior": "unknown",
+    "stock_clip_integrity": "unknown",
+    "original_protections_intact": "unknown",
+    "no_unresolved_faults": "unknown",
+    "independent_review": "unknown"
+  },
+  "new_sites": {
+    "mode_select_1": "unknown",
+    "mode_select_2": "unknown",
+    "mode_select_3": "unknown",
+    "mode_select_4": "unknown",
+    "row_fix_1": "unknown",
+    "row_fix_2": "unknown",
+    "row_fix_3": "unknown",
+    "row_fix_4": "unknown",
+    "row_fix_5": "unknown",
+    "row_fix_6": "unknown",
+    "row_fix_7": "unknown"
+  }
+}

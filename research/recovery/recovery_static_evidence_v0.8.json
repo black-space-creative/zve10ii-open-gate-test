@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-20",
+  "repository": "Maximapple/zve10ii-open-gate-test",
+  "revision": "8781f36e6c05a815b0d965a577cb5f122458d259",
+  "previous_revision": "acb7b90bcfdd645b74713caa0b27da8d09ae5321",
+  "method": "Pinned source inspection; compared declared byte ranges against independent read-only manifest; no code from contributor executed or camera connected.",
+  "source_files": [
+    {
+      "path": "contrib/zve10m2_volatile_og57cp/src/zve10m2_vol_hstype.c",
+      "blob_sha": "bf3751a3471160c9190215cbdeae384a9cce5105"
+    },
+    {
+      "path": "contrib/zve10m2_volatile_og57cp/volatile_hstype_zve10m2_102.json",
+      "blob_sha": "e888bb101c32bf6704a6bf04e002afce2cbfd011"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/ct6_level1_run.py",
+      "blob_sha": "4863c95d9bd273485f09cc8040701c363bd2ffed"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper/readcheck.c",
+      "blob_sha": "8b72b2656ae0bb8777359ba0d765dc8c4b8164d7"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/zve10m2_expected.json",
+      "blob_sha": "386db090c456cb8660b3b7d7ac13e7a492196365"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/helper_zve10m2/zve10m2read.c",
+      "blob_sha": "7183a7e0bf472b11dcf01a99e20024fb92976ce7"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/one_session.py",
+      "blob_sha": "5fff22f5879bb032f8b4a313243cec79b8d02b0b"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/zve10m2_apply.py",
+      "blob_sha": "94e448d711323c4cecb584f231f47c1571fd378a"
+    },
+    {
+      "path": "windows/tools/camera_tests/CT6_memory_read_check/zve10m2_run.py",
+      "blob_sha": "dd2d47914fabafe3caf90620e0a83836bbbcbdbd"
+    },
+    {
+      "path": "windows/tools/modding/designs/opengate_zpd_fix_zve10m2_v1.json",
+      "blob_sha": "60ec881b9d1d859fc661bd7b9b0c4c171b4cb423"
+    }
+  ],
+  "coverage": [
+    {
+      "name": "row_fix",
+      "declared_sites": 7,
+      "explicit_site_overlap": 0,
+      "identity_page_overlap": 0,
+      "dump_range_full_coverage": 0
+    },
+    {
+      "name": "mode_select",
+      "declared_sites": 4,
+      "explicit_site_overlap": 0,
+      "identity_page_overlap": 0,
+      "dump_range_full_coverage": 0
+    }
+  ],
+  "read_only_manifest": {
+    "disk_library_identities": 3,
+    "live_code_page_identities": 4,
+    "legacy_explicit_cp_sites": 76,
+    "legacy_strict_sites": 58,
+    "legacy_soft_runtime_observations": 18,
+    "diagnostic_dump_ranges": 19
+  },
+  "limitations": [
+    "Coverage findings are limited to explicit sites, identity pages and declared dump ranges in the inspected manifest.",
+    "Source-to-binary build provenance and physical recovery not verified.",
+    "No claim that a missing read causes a false READY on an actual body; only a possible source-level path.",
+    "Abstract model is not an emulator."
+  ]
+}
